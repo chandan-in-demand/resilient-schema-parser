@@ -5,6 +5,8 @@ A .NET 8 console app that maps third-party webhook payloads to a strongly typed 
 ## Run
 
 ```bash
+git clone https://github.com/chandan-in-demand/resilient-schema-parser.git
+
 cd resilient-schema-parser
 dotnet run
 ```
