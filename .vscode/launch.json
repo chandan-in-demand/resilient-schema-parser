@@ -1,0 +1,23 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug: ResilientSchemaParser",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build: ResilientSchemaParser",
+      "program": "${workspaceFolder}/bin/Debug/net8.0/ResilientSchemaParser.dll",
+      "args": [],
+      "cwd": "${workspaceFolder}",
+      // Integrated terminal (not the Debug Console) so the coloured log levels and ✓/✗ checks render.
+      "console": "integratedTerminal",
+      "stopAtEntry": false,
+      "justMyCode": true
+    },
+    {
+      "name": "Attach: .NET process",
+      "type": "coreclr",
+      "request": "attach"
+    }
+  ]
+}
